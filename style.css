@@ -1,0 +1,239 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: #ffedd8;
+}
+.calculator {
+    width: 500px;
+    padding: 10px;
+    border-radius: 10px;
+    background: #e7bc91;
+    box-shadow: 2px 2px 2px 2px black;
+}
+.calculator-screen {
+    min-height: 450px;
+    box-sizing: border-box;
+}
+.display {
+    width: 480px;
+    height: 75px;
+    background: #583101;
+    font-size: 35px;
+    padding: 10px;
+    text-align: right;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+}
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+    margin-top: 10px;
+}
+button {
+    height: 50px;
+    font-size: 20px;
+    border: 2px solid black;
+    border-radius: 10px;
+    cursor: pointer;
+}
+.number {
+    background: #d4a276;
+    color: #583101;
+}
+.operator, .clear, .backspace, .percentage {
+    background: #a47148;
+    color: #ffedd8;
+}
+.decimal {
+    background: #d4a276;
+    color: #583101;
+}
+.equals {
+    background: #6f4518;
+    color: #ffedd8;
+    grid-column: span 2;
+}
+.number:hover,
+.decimal:hover {
+    background: #bc8a5f;
+}
+.operator:hover, .clear:hover,
+.backspace:hover,
+.percentage:hover {
+    background: #8b5e34;
+}
+.equals:hover {
+    background: #603808;
+}
+button:hover {
+    transform: scale(1.03);
+}
+button:active {
+    transform: scale(0.97);
+}
+.history-button {
+    width: 100%;
+    height: 50px;
+    margin-top: 10px;
+    background: #6f4518;
+    color: #ffedd8;
+    font-size: 18px;
+    border: 2px solid #583101;
+    border-radius: 10px;
+    cursor: pointer;
+}
+.history-button:hover {
+    background: #603808;
+    transform: scale(1.01);
+}
+.history-screen {
+    display: none;
+    position: relative;
+    min-height: 450px;
+    padding: 20px;
+    box-sizing: border-box;
+}
+.history-screen h2 {
+    color: #583101;
+    text-align: center;
+    margin-top: 40px;
+}
+.history-list {
+    margin-top: 30px;
+    max-height: 300px;
+    overflow-y: auto;
+}
+.history-list div {
+    background: #f3d5b5;
+    color: #583101;
+    padding: 12px;
+    margin-bottom: 10px;
+    border-radius: 8px;
+}
+.close-history {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    width: 40px;
+    height: 40px;
+    background: #6f4518;
+    color: #ffedd8;
+    font-size: 24px;
+    border: none;
+    border-radius: 50%;
+    cursor: pointer;
+}
+.close-history:hover {
+    background: #603808;
+}
+body.dark-mode {
+    background: #583101;
+}
+body.dark-mode .calculator {
+    background: #603808;
+}
+body.dark-mode .display {
+    background: #2f1800;
+    color: #ffedd8;
+}
+body.dark-mode .number,
+body.dark-mode .decimal {
+    background: #8b5e34;
+    color: #ffedd8;
+}
+body.dark-mode .operator,
+body.dark-mode .clear,
+body.dark-mode .backspace,
+body.dark-mode .percentage {
+    background: #a47148;
+    color: #ffedd8;
+}
+body.dark-mode .equals {
+    background: #d4a276;
+    color: #583101;
+}
+body.dark-mode .number:hover,
+body.dark-mode .decimal:hover {
+    background: #bc8a5f;
+}
+body.dark-mode .operator:hover,
+body.dark-mode .clear:hover,
+body.dark-mode .backspace:hover,
+body.dark-mode .percentage:hover {
+    background: #d4a276;
+    color: #583101;
+}
+body.dark-mode .equals:hover {
+    background: #ffedd8;
+}
+body.dark-mode .history-button {
+    background: #d4a276;
+    color: #583101;
+    border-color: #ffedd8;
+}
+body.dark-mode .history-button:hover {
+    background: #ffedd8;
+}
+body.dark-mode .history-screen {
+    color: #ffedd8;
+}
+body.dark-mode .history-screen h2 {
+    color: #ffedd8;
+}
+body.dark-mode .history-list div {
+    background: #8b5e34;
+    color: #ffedd8;
+}
+body.dark-mode .close-history {
+    background: #a47148;
+    color: #ffedd8;
+}
+body.dark-mode .close-history:hover {
+    background: #d4a276;
+    color: #583101;
+}
+.theme-button {
+    width: 100%;
+    height: 45px;
+    margin-top: 10px;
+    background: #6f4518;
+    color: #ffedd8;
+    font-size: 16px;
+    border: 2px solid #583101;
+    border-radius: 10px;
+    cursor: pointer;
+}
+.theme-button:hover {
+    background: #603808;
+    transform: scale(1.01);
+}
+body.dark-mode .theme-button {
+    background: #d4a276;
+    color: #583101;
+    border-color: #ffedd8;
+}
+body.dark-mode .theme-button:hover {
+    background: #ffedd8;
+}
+
+@media (max-width: 600px) {
+
+    .calculator {
+        width: 90%;
+    }
+
+    .display {
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    button {
+        font-size: 18px;
+    }
+
+}
